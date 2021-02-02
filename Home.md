@@ -1,0 +1,33 @@
+This is a **Minecraft Forge** mod which adds a **Brick Hopper** to the game.
+
+![Brick Hopper](https://raw.githubusercontent.com/cech12/BrickHopper/master/material/brick_hopper.png)
+
+## Features
+* The Brick Hopper acts like a vanilla hopper but: 
+  * It is a bit slower than a vanilla hopper (126 ticks instead of 8) (configurable).
+  * It has only three slots.
+
+## Crafting
+
+![Crafting recipe](https://raw.githubusercontent.com/cech12/BrickHopper/master/material/crafting.png)
+
+To craft the Wooden Hopper you need five Bricks ("forge:ingots/brick") and one Chest ("forge:chests/wooden").
+
+Collecting a Brick ("forge:ingots/brick") unlocks the recipe in vanilla recipe book.
+
+## Interface
+
+![Interface](https://raw.githubusercontent.com/cech12/BrickHopper/master/material/interface.png)
+
+The interface of the Brick Hopper looks like the interface of a vanilla hopper. But instead of having five slots it has only three.
+
+## Config
+
+### brickHopperCooldown
+You can set the cooldown of the Brick Hopper with the config option `brickHopperCooldown`.
+This value sets the time (in ticks) between two operations of a Brick Hopper.
+
+Examples:
+* 8 - same time as a vanilla hopper
+* 12 - a bit slower than a vanilla hopper (**default value**) 
+* 16 - twice the time of a vanilla hopper
