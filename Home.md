@@ -4,7 +4,7 @@ This is a **Minecraft Forge** mod which adds a **Brick Hopper** to the game.
 
 ## Features
 * The Brick Hopper acts like a vanilla hopper but: 
-  * It is a bit slower than a vanilla hopper (126 ticks instead of 8) (configurable).
+  * It is a bit slower than a vanilla hopper (12 ticks instead of 8) (configurable).
   * It has only three slots.
 
 ## Crafting
