@@ -31,3 +31,18 @@ Examples:
 * 8 - same time as a vanilla hopper
 * 12 - a bit slower than a vanilla hopper (**default value**) 
 * 16 - twice the time of a vanilla hopper
+
+### brickHopperPullItemsFromWorldEnabled (since version 1.1.0)
+You can enable/disable pulling item entities lying above the Brick Hopper with the config option `brickHopperPullItemsFromWorldEnabled`. The tooltip informs the player about the missing functionality when it is disabled.
+
+Values:
+* true - enabled (**default value**)
+* false - disabled
+
+### brickHopperPullItemsFromInventoriesEnabled (since version 1.1.0)
+You can enable/disable pulling items from inventories above the Brick Hopper with the config option `brickHopperPullItemsFromInventoriesEnabled`.
+This also includes the inventories of other Brick Hoppers. This config options has no effect on the pushing mechanism. The tooltip informs the player about the missing functionality when it is disabled.
+
+Values:
+* true - enabled (**default value**)
+* false - disabled
