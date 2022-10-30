@@ -46,3 +46,9 @@ This also includes the inventories of other Brick Hoppers. This config options h
 Values:
 * true - enabled (**default value**)
 * false - disabled
+
+## Compatibility
+This mod is highly compatible with all chests and other containers of multiple mods. If you encounter any compatibility issue, please open an issue on [Github](https://github.com/cech12/WoodenHopper/issues).
+
+### Hopper+ (not compatible)
+This mod is **not** compatible with [Hopper+](https://www.curseforge.com/minecraft/mc-mods/hopper), because it is not open source and I cannot go through the code to find the issue.
